@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAVIX ASK - Premium Website Designer</title>
+<meta name="description" content="I Build Premium Websites That Grow Your Business. Fast & modern websites for Cafe, Gym, Restaurant, Club, Small Hotel & Villa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-inner">
+    <h1 class="loader-logo">RAVIX ASK<span class="dot">.</span></h1>
+    <div class="loader-bar"><div class="loader-progress"></div></div>
+    <p class="loader-text">Crafting Premium Experience</p>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+<div id="cursor-dot"></div>
+
+<!-- Header -->
+<header id="header">
+  <div class="container nav-flex">
+    <a href="#" class="logo">RAVIX ASK<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#demos">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/94729692641" target="_blank" class="btn btn-primary nav-cta">Let's Talk</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="mesh-gradient"></div>
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Available for new projects
+      </div>
+      <h1 class="hero-h1">I Build <span class="accent">Premium Websites</span> That Grow Your Business</h1>
+      <p class="hero-p">I help small businesses like Cafe, Gym, Restaurant, Club, Small Hotel & Villa get more customers with fast & modern websites.</p>
+      <div class="hero-btns">
+        <a href="#demos" class="btn btn-primary btn-lg">View Live Demos
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#work" class="btn btn-secondary btn-lg">My Work</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong data-count="50">0</strong><span>+</span><p>Projects Delivered</p></div>
+        <div><strong data-count="100">0</strong><span>%</span><p>Client Satisfaction</p></div>
+        <div><strong data-count="24">0</strong><span>/7</span><p>Support</p></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- CSS-only Dashboard Mockup -->
+      <div class="dashboard-wrap">
+        <div class="dashboard-glow"></div>
+        <div class="dashboard">
+          <div class="dash-header">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="dash-search"></div>
+            <div class="dash-avatar"></div>
+          </div>
+          <div class="dash-body">
+            <div class="dash-sidebar">
+              <div class="s-line w-60"></div>
+              <div class="s-line w-40"></div>
+              <div class="s-line w-80 active"></div>
+              <div class="s-line w-50"></div>
+              <div class="s-line w-70"></div>
+            </div>
+            <div class="dash-main">
+              <div class="dash-cards">
+                <div class="d-card"></div>
+                <div class="d-card blue"></div>
+                <div class="d-card"></div>
+              </div>
+              <div class="dash-chart">
+                <div class="chart-bars">
+                  <span style="height:40%"></span><span style="height:70%"></span><span style="height:50%"></span><span style="height:90%"></span><span style="height:65%"></span><span style="height:85%"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating mini cards -->
+        <div class="float-card fc-1">
+          <div class="fc-icon">⚡</div>
+          <div><b>98</b><small>Performance</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <div class="fc-icon blue">↗</div>
+          <div><b>+240%</b><small>Growth</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS / STACK -->
+<section id="work" class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Technology</p>
+      <h2>Pro-Level Stack</h2>
+      <p class="muted">Built with modern, performance-first tools. No bloat, just speed.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-box"><div class="skill-icon">🔶</div><h4>HTML5</h4><p>Semantic & SEO</p><span class="skill-num">01</span></div>
+      <div class="skill-box"><div class="skill-icon">🎨</div><h4>CSS3</h4><p>Modern & Fluid</p><span class="skill-num">02</span></div>
+      <div class="skill-box"><div class="skill-icon">⚡</div><h4>JavaScript</h4><p>Vanilla & Fast</p><span class="skill-num">03</span></div>
+      <div class="skill-box"><div class="skill-icon">🤖</div><h4>AI Tools</h4><p>Smart Workflow</p><span class="skill-num">04</span></div>
+      <div class="skill-box"><div class="skill-icon">💻</div><h4>VS Code</h4><p>Pro Editor</p><span class="skill-num">05</span></div>
+      <div class="skill-box"><div class="skill-icon">🧩</div><h4>Custom Code</h4><p>No Templates</p><span class="skill-num">06</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section section-dark">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Who I Help</p>
+      <h2>Crafted For Your Business</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">☕</div>
+        <h3>Cafe</h3>
+        <p>Cozy menus, online orders & Instagram-ready galleries that turn visitors into regulars.</p>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💪</div>
+        <h3>Gym</h3>
+        <p>High-energy booking, membership plans & transformation showcases that fill classes.</p>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🍽️</div>
+        <h3>Restaurant</h3>
+        <p>Beautiful food menus, table reservations & delivery integration that boosts orders.</p>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎧</div>
+        <h3>Club</h3>
+        <p>Event-driven pages, ticket sales & VIP lists that keep your nights packed.</p>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏨</div>
+        <h3>Small Hotel</h3>
+        <p>Direct booking engine, room galleries & trust-building design that beats OTA fees.</p>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏝️</div>
+        <h3>Villa</h3>
+        <p>Luxury storytelling, immersive tours & instant WhatsApp inquiry for high-ticket stays.</p>
+        <span class="service-arrow">→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE DEMOS - MOST IMPORTANT -->
+<section id="demos" class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Selected Work</p>
+      <h2>Live Demos</h2>
+      <p class="muted">Click to view real, live websites. 100% custom coded.</p>
+    </div>
+    <div class="demo-grid">
+
+      <!-- Card 1 -->
+      <div class="demo-card">
+        <div class="browser-top">
+          <div class="browser-dots"><span></span><span></span><span></span></div>
+          <div class="browser-url">ravixask.com/cafe</div>
+        </div>
+        <div class="demo-img-wrap">
+          <img src="images/juce.jpg" alt="Cafe Demo">
+          <div class="overlay">
+            <!-- REPLACE link 1 WITH YOUR CAFE DEMO LINK -->
+            <a href="https://ravix12345678.github.io/juce-cafe/" target="_blank" class="btn btn-primary">View Cafe Demo</a>
+          </div>
+        </div>
+        <div class="demo-info"><h4>Cafe Aroma</h4><p>Minimal / Warm</p></div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="demo-card">
+        <div class="browser-top">
+          <div class="browser-dots"><span></span><span></span><span></span></div>
+          <div class="browser-url">ravixask.com/restaurant</div>
+        </div>
+        <div class="demo-img-wrap">
+          <img src="images/restorent.jpg" alt="Restaurant Demo">
+          <div class="overlay">
+            <!-- REPLACE link 2 WITH YOUR RESTAURANT DEMO LINK -->
+            <a href="https://polite-begonia-48641c.netlify.app/" target="_blank" class="btn btn-primary">View Restaurant Demo</a>
+          </div>
+        </div>
+        <div class="demo-info"><h4>ZYKRN</h4><p>Premium / Dark</p></div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="demo-card">
+        <div class="browser-top">
+          <div class="browser-dots"><span></span><span></span><span></span></div>
+          <div class="browser-url">ravixask.com/bar</div>
+        </div>
+        <div class="demo-img-wrap">
+          <img src="images/bar.jpg" alt="Bar Demo">
+          <div class="overlay">
+            <!-- REPLACE link 3 WITH YOUR SALOON DEMO LINK -->
+            <a href="https://snazzy-chaja-2cd7d2.netlify.app" target="_blank" class="btn btn-primary">View Bar Demo</a>
+          </div>
+        </div>
+        <div class="demo-info"><h4>Frunkfurt</h4><p>Modern / Bold</p></div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="demo-card">
+        <div class="browser-top">
+          <div class="browser-dots"><span></span><span></span><span></span></div>
+          <div class="browser-url">ravixask.com/hotel</div>
+        </div>
+        <div class="demo-img-wrap">
+          <img src="images/hotel.jpg" alt="Hotel Demo">
+          <div class="overlay">
+            <!-- REPLACE link 4 WITH YOUR HOTEL DEMO LINK -->
+            <a href="https://ubiquitous-lamington-67801b.netlify.app/" target="_blank" class="btn btn-primary">View Hotel Demo</a>
+          </div>
+        </div>
+        <div class="demo-info"><h4>ZYKRN VILLAS</h4><p>Luxury / Hotel</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section section-dark" id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Simple Pricing</p>
+      <h2>Invest In Growth</h2>
+      <p class="muted">One-time. No monthly fees. You own everything.</p>
+    </div>
+    <div class="pricing-grid">
+      <!-- Normal -->
+      <div class="pricing-card">
+        <div class="pricing-head">
+          <h3>Normal</h3>
+          <p>Perfect for startups</p>
+          <div class="price"><span>$</span>300</div>
+        </div>
+        <ul class="features">
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Single Page Premium Design</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Mobile Responsive</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> WhatsApp Integration</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Basic SEO Setup</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> 3 Days Delivery</li>
+          <li class="disabled"><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Booking System</li>
+        </ul>
+        <button class="btn btn-secondary w-full" onclick="orderPackage('Normal', 300)">Order Normal Package</button>
+      </div>
+
+      <!-- Pro -->
+      <div class="pricing-card pro">
+        <div class="ribbon">Best Value</div>
+        <div class="popular-badge">Most Popular</div>
+        <div class="pricing-head">
+          <h3>Pro</h3>
+          <p>For serious businesses</p>
+          <div class="price"><span>$</span>400</div>
+        </div>
+        <ul class="features">
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Multi-Section Premium Design</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Advanced Animations (GSAP)</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Booking / Order System</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Advanced SEO + Speed 98+</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> Custom Dashboard Mockup</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10"/></svg> 2 Days Delivery + 30 Days Support</li>
+        </ul>
+        <button class="btn btn-primary w-full" onclick="orderPackage('Pro', 400)">Order Pro Package</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / ORDER -->
+<section id="contact" class="section">
+  <div class="container contact-grid">
+    <div class="contact-left">
+      <p class="eyebrow">Get Started</p>
+      <h2>Order Your Website</h2>
+      <p class="muted">Tell me about your business. I will reply on WhatsApp within 2 hours.</p>
+      <div class="contact-infos">
+        <div><span>Email</span><a href="mailto:raviharasankalpa27@gmail.com">raviharasankalpa27@gmail.com</a></div>
+        <div><span>WhatsApp</span><a href="https://wa.me/94729692641" target="_blank">0729692641</a></div>
+        <div><span>Location</span><p>Colombo, Sri Lanka — Working Worldwide</p></div>
+      </div>
+      <div class="trust">
+        <div class="trust-avatars"><span></span><span></span><span></span></div>
+        <p><b>12 clients</b> ordered this month</p>
+      </div>
+    </div>
+
+    <form id="orderForm" class="contact-form" action="https://formsubmit.co/raviharasankalpa27@gmail.com" method="POST">
+      <input type="hidden" name="_next" value="thankyou.html">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Website Order - RAVIX ASK">
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" name="name" id="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label>Business Type *</label>
+          <select name="business_type" id="businessType" required>
+            <option value="" disabled selected>Select</option>
+            <option>Cafe</option>
+            <option>Gym</option>
+            <option>Restaurant</option>
+            <option>Club</option>
+            <option>Small Hotel</option>
+            <option>Villa</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Package *</label>
+        <div class="package-toggle">
+          <label class="toggle-option"><input type="radio" name="package" value="Normal $300" required><span>Normal — $300</span></label>
+          <label class="toggle-option"><input type="radio" name="package" value="Pro $400" checked><span>Pro — $400 <b>Best Value</b></span></label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" id="message" rows="4" placeholder="Tell me about your business, goals, references..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-full btn-lg">Send Order → Get Reply on WhatsApp</button>
+      <p class="form-note">No spam. I reply personally on WhatsApp. Form sends to raviharasankalpa27@gmail.com</p>
+    </form>
+  </div>
+</section>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/94729692641" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.44 2.13 11.9c0 1.74.46 3.44 1.32 4.94L2 22l5.3-1.39a9.83 9.83 0 0 0 4.7 1.2h.01c5.46 0 9.9-4.44 9.9-9.9a9.78 9.78 0 0 0-2.86-6.99zm-7.01 15.24h-.01a8.18 8.18 0 0 1-4.18-1.15l-.3-.18-3.14.82.84-3.06-.2-.31a8.16 8.16 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 5.82 2.41 8.17 8.17 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.57.12-.17.25-.66.81-.81.97-.15.17-.3.19-.55.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.57-1.38-.78-1.89-.2-.49-.41-.42-.57-.43h-.49c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.74 2.65 4.21 3.72.59.25 1.05.4 1.41.51.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+</a>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<footer>
+  <div class="container footer-flex">
+    <p>© 2026 RAVIX ASK — Built with Code & Passion</p>
+    <div class="footer-links">
+      <a href="mailto:raviharasankalpa27@gmail.com">Email</a>
+      <a href="https://wa.me/94729692641" target="_blank">WhatsApp</a>
+      <span class="muted">Sri Lanka • Worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
